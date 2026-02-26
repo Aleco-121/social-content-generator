@@ -1,0 +1,22 @@
+{
+  "name": "social-content-generator",
+  "version": "1.0.0",
+  "description": "SaaS tool for generating social media content",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "stripe": "^20.4.0"
+  },
+  "keywords": [
+    "social-media",
+    "content-generation",
+    "saas",
+    "automation"
+  ],
+  "author": "Yarvis AI Assistant",
+  "license": "MIT"
+}
